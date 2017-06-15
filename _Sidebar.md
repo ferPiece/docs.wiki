@@ -1,1 +1,1 @@
-[Wiki](https://github.com/ferPiece/docs/wiki/Markdawn)
+[Wiki](https://github.com/ferPiece/docs/wiki/Markdown)
