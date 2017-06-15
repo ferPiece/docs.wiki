@@ -1,1 +1,5 @@
-Sintaxis básica para escribir Markdown.
+#### Sintaxis básica para escribir Markdown.
+
+* Parrafos
+**Ej**
+````En este texto, _estas palabras llevan itálicas_.````
