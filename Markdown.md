@@ -18,10 +18,21 @@
 
 * Encabezados
 
-  `# Title1`
+        # Title1
 
-  `## Title2`
+        ## Title2
 
-  `### Title3`
+        ### Title3
+
+     **Otra forma:** 
+
+        Encabezado1 {#id}
+
+        -------
+
+     **Permite agregar id a un encabezado para luego referenciarlo**
+
+        [Encabezado](#idDeEncabezado)
+
 ***
 
