@@ -1,8 +1,13 @@
 #### Sintaxis básica para escribir Markdown.
+***
+
+Contenido
+* [Párrafo]{#parrafo-italicas}
 
 ***
 
 * Párrafos e Itálicas
+  -------
 
   ````En este texto es un párrafo, _estas palabras llevan itálicas_.````
 
