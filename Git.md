@@ -32,7 +32,7 @@ Un método de control de versiones usado por mucha gente es copiar los archivos 
 
 Para hacer frente a este problema, los programadores desarrollaron hace tiempo VCSs locales que contenían una simple base de datos en la que se llevaba registro de todos los cambios realizados sobre los archivos (véase Figura 1).
 
-![fg1](/uploads/42f09ce1e354600d79d928d78ecff2a5/fg1.png)
+![fg1](https://github.com/ferPiece/docs/blob/master/common/fg1.png)
 Figura 1. Diagrama de control de versiones local.
 
 Una de las herramientas de control de versiones más popular fue un sistema llamado [RCS](https://en.wikipedia.org/wiki/Revision_Control_System), que todavía podemos encontrar en muchos de los ordenadores actuales. Esta herramienta funciona básicamente guardando conjuntos de parches (es decir, las diferencias entre archivos) de una versión a otra en un formato especial en disco; puede entonces recrear cómo era un archivo en cualquier momento sumando los distintos parches.
@@ -41,7 +41,7 @@ Una de las herramientas de control de versiones más popular fue un sistema llam
 
 El siguiente gran problema que encuentra la gente es que necesitan colaborar con desarrolladores en otros sistemas. Para solventar este problema, se desarrollaron los sistemas de control de versiones centralizados (Centralized Version Control Systems o CVCSs en inglés). Estos sistemas, como CVS, Subversion, y Perforce, tienen un único servidor que contiene todos los archivos versionados, y varios clientes que descargan los archivos desde ese lugar central. Durante muchos años éste ha sido el estándar para el control de versiones (véase Figura 2).
 
-![fg2](/uploads/c7bd44e35721f0d40f63785f1ee7c72a/fg2.png)
+![fg2](https://github.com/ferPiece/docs/blob/master/common/fg2.png)
 Figura 2. Diagrama de control de versiones centralizado.
 
 Esta configuración ofrece muchas ventajas, especialmente frente a VCSs locales. Por ejemplo, todo el mundo puede saber (hasta cierto punto) en qué están trabajando los otros colaboradores del proyecto. Los administradores tienen control detallado de qué puede hacer cada uno; y es mucho más fácil administrar un CVCS que tener que lidiar con bases de datos locales en cada cliente.
@@ -51,7 +51,7 @@ Sin embargo, esta configuración también tiene serias desventajas. La más obvi
 ## Sistemas de control de versiones distribuidos
 
 En un  sistemas de control de versiones distribuidos (Distributed Version Control Systems o DVCSs en inglés) los clientes no sólo descargan la última instantánea de los archivos: replican completamente el repositorio. Así, si un servidor muere, y estos sistemas estaban colaborando a través de él, cualquiera de los repositorios de los clientes puede copiarse en el servidor para restaurarlo. Cada vez que se descarga una instantánea, en realidad se hace una copia de seguridad completa de todos los datos (véase Figura 3).
-![versiones_distribuidas](/uploads/dd3c0962fe8af9a670b915f2b3d5d5b9/versiones_distribuidas.png)
+![versiones_distribuidas](https://github.com/ferPiece/docs/blob/master/common/versiones_distribuidas.png)
 Figura 3. Diagrama de control de versiones distribuido.
 
 Es más, muchos de estos sistemas se las arreglan bastante bien teniendo varios repositorios con los que trabajar, por lo que puedes colaborar con distintos grupos de gente simultáneamente dentro del mismo proyecto. Esto te permite establecer varios flujos de trabajo que no son posibles en sistemas centralizados, como pueden ser los modelos jerárquicos.
@@ -86,11 +86,11 @@ Entonces, ¿qué es Git en pocas palabras? Es muy importante asimilar esta secci
 ## Instantáneas, no diferencias
 
 La principal diferencia entre Git y cualquier otro VCS (Subversion y compañía incluidos) es cómo Git modela sus datos. Conceptualmente, la mayoría de los demás sistemas almacenan la información como una lista de cambios en los archivos. Estos sistemas (CVS, Subversion, Perforce, Bazaar, etc.) modelan la información que almacenan como un conjunto de archivos y las modificaciones hechas sobre cada uno de ellos a lo largo del tiempo, como ilustra la Figura 4.
-![fg1](/uploads/7ba332cffe78a5ec5c5fdbcb6b2f7a4a/fg1.png)
+![fg1](https://github.com/ferPiece/docs/blob/master/common/fg1%20(1).png)
 Figura 4. Otros sistemas tienden a almacenar los datos como cambios de cada archivo respecto a una versión base
 
 Git no modela ni almacena sus datos de este modo. En cambio, Git modela sus datos más como un conjunto de instantáneas de un mini sistema de archivos. Cada vez que confirmas un cambio, o guardas el estado de tu proyecto en Git, él básicamente hace una foto del aspecto de todos tus archivos en ese momento, y guarda una referencia a esa instantánea. Para ser eficiente, si los archivos no se han modificado, Git no almacena el archivo de nuevo, sólo un enlace al archivo anterior idéntico que ya tiene almacenado. Git modela sus datos más como en la Figura 5.
-![fg2](/uploads/9c0e3bd8470b1b9b608e6c64a587fa9d/fg2.png)
+![fg2](https://github.com/ferPiece/docs/blob/master/common/fg2%20(1).png)
 Figura 5. Git almacena la información como instantáneas del proyecto a lo largo del tiempo.
 
 Esta es una distinción importante entre Git y prácticamente todos los demás VCSs. Hace que Git reconsidere casi todos los aspectos del control de versiones que muchos de los demás sistemas copiaron de la generación anterior. Esto hace que Git se parezca más a un mini sistema de archivos con algunas herramientas tremendamente potentes construidas sobre él, que a un VCS.
@@ -124,7 +124,7 @@ Git tiene tres estados principales en los que se pueden encontrar tus archivos: 
 
 Esto nos lleva a las tres secciones principales de un proyecto de Git: el directorio de Git (Git directory), el directorio de trabajo (working directory), y el área de preparación (staging area).
 
-![fg3](/uploads/4b95c542121a3fb3b86b5e34c72eb935/fg3.png)
+![fg3](https://github.com/ferPiece/docs/blob/master/common/fg3.png)
 Directorio de trabajo, área de preparación y directorio de Git.
 
 El directorio de Git es donde Git almacena los metadatos y la base de datos de objetos para tu proyecto. Es la parte más importante de Git, y es lo que se copia cuando clonas un repositorio desde otro ordenador.
