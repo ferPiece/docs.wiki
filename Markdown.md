@@ -1,0 +1,1 @@
+Sintaxis básica para escribir Markdown.
