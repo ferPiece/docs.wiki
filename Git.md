@@ -19,9 +19,9 @@ Contenido
 
 # Acerca del control de versiones
 
-## ¿Que es el control de versiones, y por que debería importarte?
+## ¿Que es el control de versiones?
 
-El control de versiones es un sistema que registra los cambios realizados sobre un archivo o conjunto de archivos a lo largo del tiempo, de modo que puedas recuperar versiones específicas más adelante.
+El control de versiones es un sistema que registra los cambios realizados sobre un archivo o conjunto de archivos a lo largo del tiempo, de modo a recuperar versiones específicas más adelante.
 
 Un sistema de control de versiones (Versión Control System o VCS en inglés) permite revertir archivos a un estado anterior, revertir el proyecto entero a un estado anterior, comparar cambios a lo largo del tiempo, ver quién modificó por última vez algo que puede estar causando un problema, quién introdujo un error y cuándo, y mucho más. 
 Usar un VCS también significa generalmente que si estropeas o pierdes archivos, puedes recuperar los fácilmente.
