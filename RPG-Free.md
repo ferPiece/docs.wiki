@@ -20,8 +20,8 @@ El RPG provee en sus especificaciones hojas de desarrollo, como la H, F, D, C, I
     
     Ventajas
 
-    La sintaxis del RPG-Free es similar a los lenguajes modernos por lo que es puede ser mas fácil de aprender, ya que 
-    resulta un poco mas familiar para los programadores y mas beneficiosa.
+    La sintaxis del RPG-Free es similar a los lenguajes modernos por lo que es puede ser mas fácil
+    de aprender, ya que resulta un poco mas familiar para los programadores y mas beneficiosa.
 
 #### Ejemplo de definición.
 
