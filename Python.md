@@ -50,5 +50,33 @@ Probar python de modo interactivo:
 
 Por defecto, los archivos fuente son codificados en UTF-8 codificación estándar, a pesar de que la biblioteca estándar utiliza solamente ASCII para los identificadores. Para indicar convenciones de que el código fuente soporta UTF-8 o algún
 otro tipo de codificación usar el comando especial #!
+Ejemplo:
+
+     # -*- coding: encoding -*-
 
 ## Sintaxis
+
+En Python no es necesario definir el tipo de dato de la variable, solo basta con asignarle el valor que deseemos.
+
+     >>> n = 1
+     1
+
+Los números enteros como: 4, 20, 51, etc son del tipo **int**. Aquellos fraccionales por ejemplo 5.0, 5.16 son del tipo **float**
+
+Python puede manipular cadenas de texto, las cuales pueden ser expresadas de distintas formas. Pueden estar encerradas en comillas simples ('...') o dobles ("...") con el mismo resultado
+
+     >>> 'pan solo'  # comillas simples
+     'pan solo'
+
+La función print() produce una salida más legible, omitiendo las comillas que la encierran e imprimiendo caracteres especiales y escapados:
+
+     >>> print('pan solo')  # comillas simples
+     pan solo
+
+Se permite concatenar cadenas con el signo '+' por ejemplo:
+
+     >>> n = 'hola'
+     >>> m = 'mundo'
+     >>> print(n+' '+m)
+     hola mundo
+
