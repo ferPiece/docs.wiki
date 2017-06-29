@@ -2,7 +2,7 @@
 ---
 
  * [Introducción](#introducción)
- * []
+ * [Comandos](#comandos-basicos)
 
 
 
@@ -37,6 +37,29 @@ El RPG provee en sus especificaciones hojas de desarrollo, como la H, F, D, C, I
           PAcKED(7:3)
       /ENDIF
       ;
+
+#### Comandos basicos:
+
+* EDTLIBL      -->     Editar listado de las bibliotecas
+* ADDLIBLE   -->    Añadir biblioteca al listado de bibliotecas existentes, solo dura la sesión
+* STRPDM      -->    Para Desarrollo de programas, trabajar con miembros, objetos, bibliotecas.
+* STRSEU       -->    Editor nativo del AS400
+
+
+#### AVANZADOS
+
+* WRKACTJOB  -  Trabajar con trabajos activos, muestra el rendimiento de los trabajos básicamente un administrador de tareas.
+* WRKOBJ - Trabajar con objetos, muestra información referente a los objetos.
+* DSPPFM - Muestra miembro de archivo físico, los datos que contiene.
+* WRKPF -   Emisión de estructura
+* WRKF -     Trabajar con archivos, solo con archivos 
+* STRSQL - SQL interactivo
+* CHGPRTF - Cambia los atributos del archivo de impresora
+* WRKMSG *SYSOPR - Visualizar mensajes
+* CHGJOB - Cambiar trabajo
+* CPYF - Copiar archivo
+* CLRPFM - Limpiar tabla || archivo fisico
+
 
 #### Referencias
 ---
