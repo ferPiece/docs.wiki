@@ -157,9 +157,10 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
 ### Sentencia While
 
      >>> x = [1,2,3,4,5]
-     >>> while i < x:
-     ...    print(x)
-     ...    x++
+     >>> i = 0
+     >>> while i < len(x):
+     ...    print(x[i])
+     ...    x+=1
      ...      
      1
      2
@@ -167,9 +168,9 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
      4
      5
      >>> x = ['hola', 'mundo']
-     >>> while i != null:
-     ...     print(i)
-     ...     i++
+     >>> while i < len(x):
+     ...     print(x[i])
+     ...     i+=1
      ...
      hola
      mundo
