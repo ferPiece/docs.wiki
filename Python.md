@@ -4,7 +4,7 @@
 ### Contenido
 * [Introducción](#introducción)
 * [Modo interactivo](#modo-interactivo)
-* [Sintaxis](#sintaxis)
+* [Sintaxis](#sintaxis-basica)
 ***
 
 ## Introducción
@@ -54,7 +54,7 @@ Ejemplo:
 
      # -*- coding: encoding -*-
 
-## Sintaxis
+## Sintaxis Basica
 
 En Python no es necesario definir el tipo de dato de la variable, solo basta con asignarle el valor que deseemos.
 
