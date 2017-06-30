@@ -4,7 +4,7 @@
 ### Contenido
 * [Introducción](#introducción)
 * [Modo interactivo](#modo-interactivo)
-* [Sintaxis](#sintaxis-basica)
+* [Sintaxis Basica](#sintaxis-basica)
 ***
 
 ## Introducción
@@ -80,3 +80,25 @@ Se permite concatenar cadenas con el signo '+' por ejemplo:
      >>> print(n+' '+m)
      hola mundo
 
+Los caracteres antepuestos por \ sean interpretados como caracteres especiales, es posible usar cadenas crudas
+agregando una r antes de la primera comilla:
+
+     >>> print('C:\algun\nombre')
+     C:\algun
+     ombre
+     >>> print(r'C:\algun\nombre')
+     C:\algun\nombre
+
+Las cadenas de texto literales pueden contener múltiples líneas. Una forma es usar triple comillas: """...""" o '''...'''. Los fin de línea son incluídos automáticamente, pero es posible prevenir esto agregando una \ al final de la línea. Por ejemplo:
+
+     print("""\
+     Uso: algo [OPTIONS]
+         -h                        Muestra el mensaje de uso
+         -H nombrehost             Nombre del host al cual conectarse
+     """)
+
+produce la siguiente salida: (nota que la línea inicial no está incluída)
+
+    Uso: algo [OPTIONS]
+         -h                        Muestra el mensaje de uso
+         -H nombrehost             Nombre del host al cual conectarse
