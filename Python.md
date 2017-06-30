@@ -129,8 +129,51 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
 ## Control de flujo
 
 ### Sentencia If
+
+     >>> x = True
+     >>> if x:
+     ...    print(x)
+     ...      
+     True
+
 ### Sentencia For
+
+     >>> x = [1,2,3,4,5]
+     >>> for i in x:
+     ...    print(x)
+     ...      
+     1
+     2
+     3
+     4
+     5
+     >>> x = ['hola', 'mundo']
+     >>> for i in x:
+     ...     print(i)
+     ...
+     hola
+     mundo
+
 ### Sentencia While
+
+     >>> x = [1,2,3,4,5]
+     >>> while i < x:
+     ...    print(x)
+     ...    x++
+     ...      
+     1
+     2
+     3
+     4
+     5
+     >>> x = ['hola', 'mundo']
+     >>> while i != null:
+     ...     print(i)
+     ...     i++
+     ...
+     hola
+     mundo
+
 ### Funcion Range()
 ### Sentencia Break, Continue y Else
 ### Sentencia Pass
