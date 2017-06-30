@@ -128,5 +128,10 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
 
 ## Control de flujo
 
-
+### Sentencia If
+### Sentencia For
+### Sentencia While
+### Funcion Range()
+### Sentencia Break, Continue y Else
+### Sentencia Pass
 
