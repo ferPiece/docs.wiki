@@ -5,6 +5,13 @@
 * [Introducción](#introducción)
 * [Modo interactivo](#modo-interactivo)
 * [Sintaxis Basica](#sintaxis-basica)
+* [Control de flujo](#control-de-flujo)
+   * [Sentencia IF](#sentencia-if)
+   * [Sentencia FOR](#sentencia-for)
+   * [Sentencia WHILE](#sentencia-while)
+   * [La función Range()](#funcion-range)
+   * [Sentencia BREAK, CONTINUE, y ELSE](#sentencia-break-continue-y-else)
+   * [Sentencia PASS](#sentencia-pass)
 ***
 
 ## Introducción
@@ -73,13 +80,28 @@ La función print() produce una salida más legible, omitiendo las comillas que 
      >>> print('pan solo')  # comillas simples
      pan solo
 
-Se permite concatenar cadenas con el signo '+' por ejemplo:
+Las cadenas de texto pueden ser concatenadas (pegadas juntas) con el operador + y repetidas con *:Las cadenas de texto pueden ser concatenadas (pegadas juntas) con el operador + y repetidas con *:
 
      >>> n = 'hola'
      >>> m = 'mundo'
-     >>> print(n+' '+m)
-     hola mundo
+     >>> print(3 * n + ' ' + m)
+     holaholahola mundo
 
+Dos o más cadenas literales (aquellas encerradas entre comillas) una al lado de la otra son automáticamente concatenadas:
+
+     >>> 'Ho'  'La'
+     'HoLa'
+
+Esto solo funciona con dos literales, no con variables ni expresiones.
+
+     >>> prefijo = 'Ho'
+     prefijo 'La'
+     ...
+     SintaxError: invalid sintax
+     >>> ('Hola' * 3) 'Mundo'
+     ...
+     SintaxError: invalid sintax
+     
 Los caracteres antepuestos por \ sean interpretados como caracteres especiales, es posible usar cadenas crudas
 agregando una r antes de la primera comilla:
 
@@ -102,3 +124,9 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
     Uso: algo [OPTIONS]
          -h                        Muestra el mensaje de uso
          -H nombrehost             Nombre del host al cual conectarse
+
+
+## Control de flujo
+
+
+
