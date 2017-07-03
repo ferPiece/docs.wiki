@@ -174,8 +174,58 @@ produce la siguiente salida: (nota que la línea inicial no está incluída)
      ...
      hola
      mundo
+     >>>
 
 ### Funcion Range()
+
+Si es necesario iterar una secuencia de números, es apropiado utilizar la funcion **range()**, la cual genera progresiones aritméticas: 
+
+    >>> for i in range(5):
+    ...     print(i)
+    ...
+    0
+    1
+    2
+    3
+    4
+    >>>
+
+El valor final nunca forma parte de la secuencia, **range(10)** genera 10 valores, los indices correspondientes para los
+items de una secuencia de longitud 10.
+Es posible hacer que el rango empiece con otro número, o especificar un incremento diferente (incluso negativo; algunas
+veces se lo llama ‘paso’):
+
+    >>> for i in range(5, 10):
+    ...     print(i)
+    ...
+    5
+    6
+    7
+    8
+    9
+    >>>
+    >>> for i in range(0, 10, 3):
+    ...     print(i)
+    ...
+    0
+    3
+    6
+    9
+    >>>
+
+Para iterar sobre los índices de una secuencia, podés combinar range() y len() así:
+
+    >>> names = ['Cynthia', 'Adrian', 'Karina', 'Marcelo', 'Doris', 'Davis']
+    >>> for i in range(len(names)):
+    ...     print(i, names[i])
+    ...
+    0 Cynthia
+    1 Adrian
+    2 Karina
+    3 Marcelo
+    4 Doris
+    5 David
+
 ### Sentencia Break, Continue y Else
 ### Sentencia Pass
 
