@@ -243,5 +243,9 @@ lista (con for) o cuando la condición se hace falsa (con while), pero no cuando
     ...        print(n, ' es un numero primo.')
     ...
 
+Cuando se usa con un ciclo, el **else** tiene más en común con el **else** de una declaración **try** que con el de 
+un **if**: el **else** de un **try** se ejecuta cuando no se genera ninguna excepción, y el **else** de un ciclo se
+ejecuta cuando no hay ningún **break**
+
 ### Sentencia Pass
 
