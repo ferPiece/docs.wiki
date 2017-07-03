@@ -227,5 +227,21 @@ Para iterar sobre los índices de una secuencia, podés combinar range() y len()
     5 David
 
 ### Sentencia Break, Continue y Else
+
+La sentencia break, como en C, termina el bucle for o while más anidado.
+
+Las sentencias del bucle pueden tener una cláusula else que es ejecutada cuando el bucle termina, luego de agotar la 
+lista (con for) o cuando la condición se hace falsa (con while), pero no cuando el bucle es terminado con la sentencia break. Se ejemplifica en el siguiente bucle, que busca números primos:
+
+    >>> for n in range(2,10):
+    ...    for x in range(2, n):
+    ...        if n % x == 0:
+    ...            print(n, 'es igual a ', x, '*', n/x)
+    ...            break
+    ...    else:
+    ...        # sigue el bucle sin encontrar un factor
+    ...        print(n, ' es un numero primo.')
+    ...
+
 ### Sentencia Pass
 
