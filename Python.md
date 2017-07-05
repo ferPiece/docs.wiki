@@ -304,11 +304,11 @@ a = f(1, 2) + g(3, 4).
 
 * Nombrar las clases y funciones consistentemente; la convención es usar NotacionCamello para clases y 
 minusculas_con_guiones_bajos para funciones y métodos. Siempre usá self como el nombre para el primer argumento 
-en los métodos (mirá Un primer vistazo a las clases para más información sobre clases y métodos).
+en los métodos.
 
-* No uses codificaciones estrafalarias si esperás usar el código en entornos internacionales. El default de 
+* No usar codificaciones estrafalarias si esperás usar el código en entornos internacionales. El default de 
 Python, UTF-8, o incluso ASCII plano funcionan bien en la mayoría de los casos.
 
-* De la misma manera, no uses caracteres no-ASCII en los identificadores si hay incluso una pequeñísima chance 
+* De la misma manera, no usar caracteres no-ASCII en los identificadores si hay incluso una pequeñísima chance 
 de que gente que hable otro idioma tenga que leer o mantener el código.
 
