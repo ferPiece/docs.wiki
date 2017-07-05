@@ -16,6 +16,8 @@
    * [Estilo de codificación](#estilo-de-codificación-pep8)
 * [Estructuras de Datos](#estructuras-de-datos)
    * [Listas](#listas)
+   * [Pilas](#pilas)
+   * [Colas](#colas)
 ***
 
 ## Introducción
@@ -356,3 +358,41 @@ Ejemplos.
      'elemento5'
      >>> lista
      ['elemento1', 'elemento1', 'elemento2', 'elemento2', 'elemento3', 'elemento4']
+
+### Pilas
+
+Los métodos de lista hacen que resulte muy fácil usar una lista como una pila, donde el último elemento añadido es el
+primer elemento retirado (**“último en entrar, primero en salir”**). 
+
+* Para agregar un ítem a la cima de la pila, se usa **append()**. 
+* Para retirar un ítem de la cima de la pila, se usa **pop()** sin un índice explícito. 
+
+Por ejemplo:
+
+    >>> pila = [5,4,7,8,9,4,2]
+    >>> pila.append(3)
+    >>> pila.append(6)
+    >>> pila
+    [5,4,7,8,9,4,2,3,6]
+    >>> pila.pop()
+    7
+    >>> pila
+    [5,4,7,8,9,4,2,3]
+
+### Colas
+
+Es posible usar una lista como una cola, donde el primer elemento añadido es el primer elemento retirado 
+(**“primero en entrar, primero en salir”**); sin embargo, las listas no son eficientes para este propósito. Agregar y sacar del final de la lista es rápido, pero insertar o sacar del comienzo de una lista es lento (porque todos los otros elementos tienen que ser desplazados por uno).
+
+Para implementar una cola, usá collections.deque el cual fue diseñado para agregar y sacar de ambas puntas de forma rápida. Por ejemplo:
+     
+     >>> from collections import deque
+     >>> queue = deque(["Fer", "Cyn", "Rodrigo"])
+     >>> queue.append("Nico")         # llega Nico
+     >>> queue.append("Lili")        # llega Lili
+     >>> queue.popleft()               # el primero en llegar ahora se va
+     'Fer'
+     >>> queue.popleft()               # el segundo en llegar ahora se va
+     'Cyn'
+     >>> queue                         # el resto de la cola en órden de llegada
+     ['Rodrigo', 'Nico', 'Lili']
