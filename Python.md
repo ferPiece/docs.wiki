@@ -473,6 +473,8 @@ Por ejemplo:
 
 ## Tuplas
 
+Una tupla consiste de un número de valores separados por comas, por ejemplo:
+
     >>> t = 12345, 54321, 'hola!'
     >>> t[0]
     12345
@@ -491,3 +493,32 @@ Por ejemplo:
     ... v = ([1, 2, 3], [3, 2, 1])
     >>> v
     ([1, 2, 3], [3, 2, 1])
+
+En la salida las tuplas siempre se encierran entre paréntesis, para que las tuplas anidadas puedan interpretarse
+correctamente; pueden ingresarse con o sin paréntesis, aunque a menudo los paréntesis son necesarios de todas 
+formas (si la tupla es parte de una expresión más grande). 
+
+No es posible asignar a los ítems individuales de una tupla, pero sin embargo sí se puede crear tuplas que contengan 
+objetos mutables, como las listas.
+A pesar de que las tuplas puedan parecerse a las listas, frecuentemente se utilizan en distintas situaciones y para 
+distintos propósitos. 
+
+Las tuplas son inmutables y normalmente contienen una secuencia heterogénea de elementos que son accedidos al
+desempaquetar o indizar (o incluso acceder por atributo en el caso de las namedtuples). 
+Las listas son mutables, y sus elementos son normalmente homogéneos y se acceden iterando a la lista.
+
+Un problema particular es la construcción de tuplas que contengan 0 o 1 ítem: la sintaxis presenta algunas peculiaridades
+para estos casos. Las tuplas vacías se construyen mediante un par de paréntesis vacío; una tupla con un ítem se construye
+poniendo una coma a continuación del valor (no alcanza con encerrar un único valor entre paréntesis). Feo, pero efectivo. 
+
+Por ejemplo:
+
+    >>> vacia = ()
+    >>> singleton = 'hola',    # <-- notar la coma al final
+    >>> len(vacia)
+    0
+    >>> len(singleton)
+    1
+    >>> singleton
+    ('hola',)
+
