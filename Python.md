@@ -401,4 +401,25 @@ Para implementar una cola, usá collections.deque el cual fue diseñado para agr
 
 ### [Comprensión de Listas](#contenido)
 
-Las listas aveces no me comprenden :sweat:
+Las listas aveces no me comprenden :cry::cry::cry:
+
+Las comprensiones de listas ofrecen una manera concisa de crear listas. Sus usos comunes son para hacer nuevas listas 
+donde cada elemento es el resultado de algunas operaciones aplicadas a cada miembro de otra secuencia o iterable, o para
+crear una subsecuencia de esos elementos para satisfacer una condición determinada.
+
+**Por ejemplo** :thinking:
+
+Asumir que queremos crear una lista de cuadrados, como:
+
+    >>> cuadrados = []
+    >>> for x in range(10):
+    ...     cuadrados.append(x**2)
+    ...
+    >>> cuadrados
+    [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+
+Podemos calcularlo de la siguiente manera:
+
+    >>> cuadrados = [x ** 2 for x in range(10)]
+
+que según leo por todos lados es más conciso y legible. :sweat_smile: 
