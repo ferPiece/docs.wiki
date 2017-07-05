@@ -423,3 +423,23 @@ Podemos calcularlo de la siguiente manera:
     >>> cuadrados = [x ** 2 for x in range(10)]
 
 que según leo por todos lados es más conciso y legible. :sweat_smile: 
+
+#### OPA
+
+Una lista de comprensión consiste de corchetes rodeando una expresión seguida de la declaración for y luego cero o más
+declaraciones for o if. El resultado será una nueva lista que sale de evaluar la expresión en el contexto de los 
+for o if que le siguen. Por ejemplo, esta lista de comprensión combina los elementos de dos listas si no son iguales:
+
+     >>> [(x, y) for x in [1,2,3] for y in [3,1,4] if x != y]
+     [(1, 3), (1, 4), (2, 3), (2, 1), (2, 4), (3, 1), (3, 4)]
+
+lo cual es equivalente en forma tradicional a:
+
+     >>> combs = []
+     >>> for x in [1,2,3]:
+     ...     for y in [3,1,4]:
+     ...         if x != y:
+     ...             combs.append((x, y))
+     ...
+     >>> combs
+     [(1, 3), (1, 4), (2, 3), (2, 1), (2, 4), (3, 1), (3, 4)]
