@@ -447,3 +447,25 @@ lo cual es equivalente en forma tradicional a:
 
 
 ## Instrucción [del](#instruccion-del)
+
+Hay una manera de quitar un ítem de una lista dado su índice en lugar de su valor: la instrucción [del](#instruccion-del).
+Esta es diferente del método **pop()**, el cual devuelve un valor. 
+
+La instrucción del también puede usarse para quitar secciones de una lista o vaciar la lista completa. 
+
+Por ejemplo:
+
+    >>> a = [-1, 1, 66.25, 333, 333, 1234.5]
+    >>> del a[0] 
+    >>> a
+    [1, 66.25, 333, 333, 1234.5]
+    >>> del a[2:4]
+    >>> a
+    [1, 66.25, 1234.5]
+    >>> del a[:]
+    >>> a
+    []
+
+[del](#instruccion-del) puede usarse también para eliminar variables:
+
+    >>> del a
