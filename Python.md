@@ -13,6 +13,7 @@
    * [Sentencia BREAK, CONTINUE, y ELSE](#sentencia-break-continue-y-else)
    * [Sentencia PASS](#sentencia-pass)
    * [Funciones](#funciones)
+   * [Estilo de codificación](#estilo-de-codificación-pep8)
 ***
 
 ## Introducción
@@ -280,7 +281,7 @@ La primer sentencia de una función puede ser opcionalmente un docstrings.
     ...     pass
     ...
 
-### Estilo de codificación [PEP8]()
+### Estilo de codificación [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 * Usar sangrías de 4 espacios, no tabs.
 
