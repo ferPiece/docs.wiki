@@ -337,22 +337,22 @@ opcionales **star** y **end** se utilizan para limitar la búsqueda.
 
 Ejemplos.
 
-    >>> lista = ['elemento1', 'elemento2', 'elemento3', 'elemento4', 'elemento1', 'elemento2']
-    >>> lista.count('elemento1')
-    2
-    >>> lista.index('elemento2')
-    1
-    >>> lista.index('elemento2', 4)
-    5
-    >>> lista.reverse()
-    >>> lista
-    ['elemento2', 'elemento1', 'elemento4', 'elemento3', 'elemento2', 'elemento1']
-    >>> lista.append('elemento5')
-    >>> lista
-    ['elemento2', 'elemento1', 'elemento4', 'elemento3', 'elemento2', 'elemento1', 'elemento5']
-    >>> lista.sort()
-    ['elemento1', 'elemento1', 'elemento2', 'elemento2', 'elemento3', 'elemento4', 'elemento5']
-    >>> lista.pop()
-    'elemento5'
-    >>> lista
-    ['elemento1', 'elemento1', 'elemento2', 'elemento2', 'elemento3', 'elemento4']
+     >>> lista = ['elemento1', 'elemento2', 'elemento3', 'elemento4', 'elemento1', 'elemento2']
+     >>> lista.count('elemento1')
+     2
+     >>> lista.index('elemento2')
+     1
+     >>> lista.index('elemento2', 4)
+     5
+     >>> lista.reverse()
+     >>> lista
+     ['elemento2', 'elemento1', 'elemento4', 'elemento3', 'elemento2', 'elemento1']
+     >>> lista.append('elemento5')
+     >>> lista
+     ['elemento2', 'elemento1', 'elemento4', 'elemento3', 'elemento2', 'elemento1', 'elemento5']
+     >>> lista.sort()
+     ['elemento1', 'elemento1', 'elemento2', 'elemento2', 'elemento3', 'elemento4', 'elemento5']
+     >>> lista.pop()
+     'elemento5'
+     >>> lista
+     ['elemento1', 'elemento1', 'elemento2', 'elemento2', 'elemento3', 'elemento4']
