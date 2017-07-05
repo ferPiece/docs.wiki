@@ -14,6 +14,8 @@
    * [Sentencia PASS](#sentencia-pass)
    * [Funciones](#funciones)
    * [Estilo de codificación](#estilo-de-codificación-pep8)
+* [Estructuras de Datos](#estructuras-de-datos)
+   * [Listas](#listas)
 ***
 
 ## Introducción
@@ -311,4 +313,14 @@ Python, UTF-8, o incluso ASCII plano funcionan bien en la mayoría de los casos.
 
 * De la misma manera, no usar caracteres no-ASCII en los identificadores si hay incluso una pequeñísima chance 
 de que gente que hable otro idioma tenga que leer o mantener el código.
+
+
+## Estructuras de Datos
+
+### Listas
+
+Principales métodos de los objetos de una lista:
+
+* list.**apend(x)**
+* list.**apend(x)**
 
