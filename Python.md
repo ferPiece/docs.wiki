@@ -18,6 +18,7 @@
    * [Listas](#listas)
    * [Pilas](#pilas)
    * [Colas](#colas)
+   * [Comprensión de Listas](#comprensión-de-listas)
 ***
 
 ## Introducción
@@ -389,10 +390,14 @@ Para implementar una cola, usá collections.deque el cual fue diseñado para agr
      >>> from collections import deque
      >>> queue = deque(["Fer", "Cyn", "Rodrigo"])
      >>> queue.append("Nico")         # llega Nico
-     >>> queue.append("Lili")        # llega Lili
-     >>> queue.popleft()               # el primero en llegar ahora se va
+     >>> queue.append("Lili")         # llega Lili
+     >>> queue.popleft()              # el primero en llegar ahora se va
      'Fer'
-     >>> queue.popleft()               # el segundo en llegar ahora se va
+     >>> queue.popleft()              # el segundo en llegar ahora se va
      'Cyn'
-     >>> queue                         # el resto de la cola en órden de llegada
+     >>> queue                        # el resto de la cola en órden de llegada
      ['Rodrigo', 'Nico', 'Lili']
+
+
+### [Comprensión de Listas](#contenido)
+
