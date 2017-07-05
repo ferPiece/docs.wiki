@@ -19,6 +19,7 @@
    * [Pilas](#pilas)
    * [Colas](#colas)
    * [Comprensión de Listas](#comprensión-de-listas)
+* [La instrucción del](#instrucción-del)
 ***
 
 ## Introducción
@@ -443,3 +444,6 @@ lo cual es equivalente en forma tradicional a:
      ...
      >>> combs
      [(1, 3), (1, 4), (2, 3), (2, 1), (2, 4), (3, 1), (3, 4)]
+
+
+## Instrucción [del](#instruccion-del)
