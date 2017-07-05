@@ -1,4 +1,4 @@
-#### Resumen básico sobre Python.
+#### Resumen básico sobre Python. :sweat_smile: 
 ***
 
 ### Contenido
