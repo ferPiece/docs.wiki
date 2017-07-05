@@ -321,13 +321,17 @@ de que gente que hable otro idioma tenga que leer o mantener el código.
 
 Principales métodos de los objetos de una lista:
 
-* list.**apend(x)**
-* list.**extend(x)**
-* list.**insert(i, x)**
-* list.**remove(x)**
-* list.**pop([i])**
-* list.**clear()**
-* list.**index(x[, start[, end]])**
-* list.**count(x)**
-* list.**sort(key=None, reverse=Faksex)**
-* list.**apend(x)**
+* list.**apend(x)** : Agregar un ítem al final de la lista.
+* list.**extend(L)** : Extiende la lista agregándole todos los ítems de la lista dada.
+* list.**insert(i, x)** : Inserta un ítem en una posición dada. El primer argumento es la posición seguido del valor.
+* list.**remove(x)** : Quita el primer ítem de la lista cuyo valor sea **x**. Da error si no existe el ítem.
+* list.**pop([i])** : Quita el ítem de la lista en la posición dada y lo devuelve.
+* list.**pop()** : Si no especifica el indice, quita y devuelve el ultimo elemento de la lista.
+* list.**clear()** : Quita todos los elementos de la lista.
+* list.**index(x[, start[, end]])** : Devuelve un indice de la lista cuyo primer valor sea igual a **x**, los parámetros
+opcionales **star** y **end** se utilizan para limitar la búsqueda.
+* list.**count(x)** : Devuelve el número de veces que aparece **x** en la lista.
+* list.**sort(key=None, reverse=False)** : 
+* list.**reverse(x)**
+* list.**copy(x)**
+
