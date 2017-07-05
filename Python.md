@@ -401,3 +401,4 @@ Para implementar una cola, usá collections.deque el cual fue diseñado para agr
 
 ### [Comprensión de Listas](#contenido)
 
+Las listas aveces no me comprenden :sweat:
