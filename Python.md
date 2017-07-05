@@ -1,4 +1,4 @@
-#### Todo lo referente a Python.
+#### Resumen básico sobre Python.
 ***
 
 ### Contenido
@@ -249,3 +249,20 @@ ejecuta cuando no hay ningún **break**
 
 ### Sentencia Pass
 
+La sentencia **pass** no hace nada. Se puede usar para cuando una sentencia es requerida por la sintaxis pero el programa no requiere ninguna acción. Ejemplo
+
+    >>> while True:
+    ...    pass #Espera ocupado hasta la interrupción del teclado (Ctrl + C)
+    ...
+
+Se usa normalmente para crear clases en un mínima expresión
+
+    >>> class MyClase:
+    ...     pass
+    ...
+
+También puede usar para definir la cabecera de una función
+
+    >>> def mi_funcion(*args):
+    ...     pass
+    ...
