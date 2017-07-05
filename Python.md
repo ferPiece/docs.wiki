@@ -20,6 +20,7 @@
    * [Colas](#colas)
    * [Comprensión de Listas](#comprensión-de-listas)
 * [La instrucción del](#instrucción-del)
+* [Tuplas](#tuplas)
 ***
 
 ## Introducción
@@ -469,3 +470,24 @@ Por ejemplo:
 [del](#instruccion-del) puede usarse también para eliminar variables:
 
     >>> del a
+
+## Tuplas
+
+    >>> t = 12345, 54321, 'hola!'
+    >>> t[0]
+    12345
+    >>> t
+    (12345, 54321, 'hola!')
+    >>> # Las tuplas pueden anidarse:
+    ... u = t, (1, 2, 3, 4, 5)
+    >>> u
+    ((12345, 54321, 'hola!'), (1, 2, 3, 4, 5))
+    >>> # Las tuplas son inmutables:
+    ... t[0] = 88888
+    Traceback (most recent call last):
+    File "<stdin>", line 1, in <module>
+    TypeError: 'tuple' object does not support item assignment
+    >>> # pero pueden contener objetos mutables:
+    ... v = ([1, 2, 3], [3, 2, 1])
+    >>> v
+    ([1, 2, 3], [3, 2, 1])
