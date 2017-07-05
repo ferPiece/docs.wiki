@@ -12,6 +12,7 @@
    * [La función Range()](#funcion-range)
    * [Sentencia BREAK, CONTINUE, y ELSE](#sentencia-break-continue-y-else)
    * [Sentencia PASS](#sentencia-pass)
+   * [Funciones](#funciones)
 ***
 
 ## Introducción
@@ -266,3 +267,18 @@ También puede usar para definir la cabecera de una función
     >>> def mi_funcion(*args):
     ...     pass
     ...
+
+### Funciones
+
+Definir una función pro medio de la palabra reservada **def** seguido del nombre de la función y la lista de parámetros
+formales entre paréntesis. Las sentencias que forman parte del cuerpo de la función empiezan en la linea siguiente y deben estar con sangría.
+
+La primer sentencia de una función puede ser opcionalmente un docstrings.
+
+    >>> def nombre_funcion(*args):
+    ...     """Docstrings para documentar la función"""
+    ...     pass
+    ...
+
+#### Ejemplos de funciones
+
