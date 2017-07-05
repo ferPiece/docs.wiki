@@ -322,5 +322,12 @@ de que gente que hable otro idioma tenga que leer o mantener el código.
 Principales métodos de los objetos de una lista:
 
 * list.**apend(x)**
+* list.**extend(x)**
+* list.**insert(i, x)**
+* list.**remove(x)**
+* list.**pop([i])**
+* list.**clear()**
+* list.**index(x[, start[, end]])**
+* list.**count(x)**
+* list.**sort(key=None, reverse=Faksex)**
 * list.**apend(x)**
-
