@@ -58,12 +58,12 @@ Se agregan de la siguiente manera:
 ***
 Aquí una rápida comparación de la sintaxis HTML y Markdown
 
-    <h1>Encabezado Uno</h1>                                 #Encabezado Uno
-    <h2>Encabezado Dos</h2>                                 ##Encabezado Dos
-    <h3>Encabezado Tres</h3>                                ###Encabezado Tres
-    <h4>Encabezado Cuatro</h4>                              ####Encabezado Cuatro
-    <h5>Encabezado Cinco</h5>                               #####Encabezado Cinco
-    <h6>Encabezado Seis</h6>                                ######Encabezado Seis
+    <h1>Encabezado Uno</h1>                                 # Encabezado Uno
+    <h2>Encabezado Dos</h2>                                 ## Encabezado Dos
+    <h3>Encabezado Tres</h3>                                ### Encabezado Tres
+    <h4>Encabezado Cuatro</h4>                              #### Encabezado Cuatro
+    <h5>Encabezado Cinco</h5>                               ##### Encabezado Cinco
+    <h6>Encabezado Seis</h6>                                ###### Encabezado Seis
     <hr />                                                  ***
     <em>Texto Resaltado</em>>                               *Texto Resaltado*
     <strong>Texto en Negritas</strong>                      **Texto en Negritas**
