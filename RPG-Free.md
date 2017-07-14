@@ -63,23 +63,30 @@ El RPG provee en sus especificaciones hojas de desarrollo, como la H, F, D, C, I
 
 ### LISTADO DE %BIFs en RPG ILE (RPG-IV)
 ---
-      Función                  Sintaxis                  Descripción
-      --------------------------------------------------------------------------------
-      %Abs                     %Abs(numeric expression)  Devuelve el valor absoluto.
-      --------------------------------------------------------------------------------
-      %Addr                    %Addr(variable)           Devuelve un puntero que 
+      Función            Sintaxis                        Descripción
+      ----------------------------------------------------------------------------------
+      %Abs         %Abs(numeric expression)              Devuelve el valor absoluto.
+      ----------------------------------------------------------------------------------
+      %Addr        %Addr(variable)                       Devuelve un puntero que 
                                                          contiene la dirección a la 
                                                          variable especificada.
-      --------------------------------------------------------------------------------
-      %Alloc                   %Alloc(num)               Asigna la cantidad específica
+      ----------------------------------------------------------------------------------
+      %Alloc       %Alloc(num)                           Asigna la cantidad específica
                                                          de almacenamiento.
-      --------------------------------------------------------------------------------
-      %Char                    %Char(expression)         Convierte la expresión de 
+      ----------------------------------------------------------------------------------
+      %Char        %Char(expression)                     Convierte la expresión de 
                                                          carácter de tipo.
-      -------------------------------------------------------------------------------------------------------------
-%Check	%Check(comparator:base{:start})	Busca el primer carácter en la cadena de base que no está en la comparación. ^
-%CheckR	%CheckR(comparator:base{:start})	Busca el último carácter en la cadena de base que no está en la comparación. ^
-%Date	%Date(expression{:date-format})	Convierte la expresión de una fecha. ^
+      ----------------------------------------------------------------------------------
+      %Check       %Check(comparator:base{:start})	 Busca el primer carácter en la 
+                                                         cadena de base que no está en 
+                                                         la comparación.
+      ----------------------------------------------------------------------------------
+      %CheckR      %CheckR(comparator:base{:start})      Busca el último carácter en la 
+                                                         cadena de base que no está en 
+                                                         la comparación.
+      ----------------------------------------------------------------------------------
+      %Date        %Date(expression{:date-format})       Convierte la expresión de una fecha.
+      ----------------------------------------------------------------------------------
 %Days	%Days(num)	Convierte el número en una duración, en días. ^
 %Dec	%Dec(numeric expression{:precision:decimal places})	Convierte el valor de la expresión numérica a decimal (con embalaje) con formato de dígitos decimales de precisión y las posiciones decimales. ^
 %DecH	%DecH(numeric expression{:precision:decimal places})	Igual que el% de diciembre función integrada, excepto media modifica se aplica. ^
