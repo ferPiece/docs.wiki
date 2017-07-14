@@ -90,10 +90,23 @@ El RPG provee en sus especificaciones hojas de desarrollo, como la H, F, D, C, I
       %Days        %Days(num)                            Convierte el número en una duración,
                                                          en días.
       ----------------------------------------------------------------------------------------
-%Dec	%Dec(numeric expression{:precision:decimal places})	Convierte el valor de la expresión numérica a decimal (con embalaje) con formato de dígitos decimales de precisión y las posiciones decimales. ^
-%DecH	%DecH(numeric expression{:precision:decimal places})	Igual que el% de diciembre función integrada, excepto media modifica se aplica. ^
-%DecPos	%DecPos(numeric expression)	Devuelve el número de posiciones decimales en la expresión numérica. ^
-%Diff	%Diff(op1:op2:unit)	Calcula la diferencia (duración) entre dos fecha, la hora, o los valores de marca de tiempo en las unidades especificadas. ^
+      %Dec         %Dec(numeric{:precision:decimal})     Convierte el valor de la expresión 
+                                                         numérica a decimal (con embalaje) 
+                                                         con formato de dígitos decimales de 
+                                                         precisión y las posiciones decimales.
+      ----------------------------------------------------------------------------------------
+      %DecH        %DecH(numeric{:precision:decimal})    Igual que el% de diciembre función 
+                                                         integrada, excepto media modifica se 
+                                                         aplica.
+      ----------------------------------------------------------------------------------------
+      %DecPos      %DecPos(numeric expression)           Devuelve el número de posiciones 
+                                                         decimales en la expresión numérica.
+      ----------------------------------------------------------------------------------------
+      %Diff        %Diff(op1:op2:unit)                   Calcula la diferencia (duración) entre
+                                                         dos fecha, la hora, o los valores de 
+                                                         marca de tiempo en las unidades 
+                                                         especificadas.
+      ----------------------------------------------------------------------------------------
 %Div	%Div(n:m)	Divide n por m, y devuelve la parte entera del resultado. ^
 %EditC	%EditC(numeric : editcode)	Devuelve un número de caracteres que representa el valor numérico editado de acuerdo con la edición de código. ^
 %EditFlt	%EditFlt(numeric expression)	Convierte el valor de la expresión numérica de la representación de caracteres pantalla externa de flotador. ^
