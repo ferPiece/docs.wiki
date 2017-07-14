@@ -63,17 +63,19 @@ El RPG provee en sus especificaciones hojas de desarrollo, como la H, F, D, C, I
 
 ### LISTADO DE %BIFs en RPG ILE (RPG-IV)
 ---
-      Función                              Sintaxis	                 Descripción
-      -------------------------------------------------------------------------------------------------------------
-      %Abs	                          %Abs(numeric expression)	    Devuelve el valor absoluto.
-      -------------------------------------------------------------------------------------------------------------
-      %Addr                           %Addr(variable)                   Devuelve un puntero que contiene  
-                                                                        la dirección a la variable especificada.
-      -------------------------------------------------------------------------------------------------------------
-      %Alloc                          %Alloc(num)                       Asigna la cantidad específica de 
-                                                                        almacenamiento.
-      -------------------------------------------------------------------------------------------------------------
-      %Char                           %Char(expression)                 Convierte la expresión de carácter de tipo.
+      Función                  Sintaxis                  Descripción
+      --------------------------------------------------------------------------------
+      %Abs                     %Abs(numeric expression)  Devuelve el valor absoluto.
+      --------------------------------------------------------------------------------
+      %Addr                    %Addr(variable)           Devuelve un puntero que 
+                                                         contiene la dirección a la 
+                                                         variable especificada.
+      --------------------------------------------------------------------------------
+      %Alloc                   %Alloc(num)               Asigna la cantidad específica
+                                                         de almacenamiento.
+      --------------------------------------------------------------------------------
+      %Char                    %Char(expression)         Convierte la expresión de 
+                                                         carácter de tipo.
       -------------------------------------------------------------------------------------------------------------
 %Check	%Check(comparator:base{:start})	Busca el primer carácter en la cadena de base que no está en la comparación. ^
 %CheckR	%CheckR(comparator:base{:start})	Busca el último carácter en la cadena de base que no está en la comparación. ^
