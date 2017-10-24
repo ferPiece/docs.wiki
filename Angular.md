@@ -18,7 +18,7 @@
   * Creamos el componente dos con el nuevo prefijo
   * Hacemos el registro del componente y lo añadimos al html
 
-###Herramientas
+### Herramientas
 * **Angular:** es el nuevo framework creado por Google continuación de AngularJS, aunque totalmente diferente.
 * **Angular CLI:** creador de proyectos para Angular que nos crea la configuración necesaria para lanzar un proyecto en poco tiempo, y dedicarnos a aprender este nuevo framework, esta desarrollado por el mismo equipo que desarrolla Angular.
 * **Node.js:** es un entorno multiplataforma y de código abierto orientado a servidores que nos permite programar en JavaScript del lado del servidor
