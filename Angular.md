@@ -1,4 +1,5 @@
-1. **INTRODUCCIÓN A ANGULAR**
+[Párrafo](#párrafos-e-itálicas)
+1. [**INTRODUCCIÓN A ANGULAR**](#Introduccion-a-angular)
 * ¿Qué es TypeScript?
 * Instalación básica para empezar: Node.js + npm
 2. **CREAMOS UN PROYECTO ANGULAR MANUAL**
@@ -25,3 +26,6 @@
 npm: es el gestor de paquetes por defecto de Node.js para JavaScript.
 * **TypeScript:** un super conjunto de JavaScript, ya que como veremos este lenguaje se traduce en el momento de la compilación a JavaScript
 * **JavaScript:** el conocidísimo lenguaje del lado cliente
+
+
+## INTRODUCCION A ANGULAR
