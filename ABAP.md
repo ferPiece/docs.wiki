@@ -99,3 +99,29 @@ complejos.
 * STRING - tipo de cadena de caracteres de longitud dinámica
 * XSTRING - tipo para secuencia de bytes de longitud dinámica (cadena
 heXadecimal)
+#### Tipos estándar ABAP incompletos
+* C - tipo para cadena de caracteres para la que se debe especificar la
+longitud fija
+* N - tipo para cadena de caracteres numérica para que se debe especificar
+la longitud fija
+* X - tipo para secuencia de bytes (cadena heXadecimal) para la que se debe
+especificar la longitud fija
+* P - tipo para número empaquetado para el que se debe especificar la
+longitud fija. En la definición de un número empaquetado, es posible que
+también se especifique la cantidad de puntos decimales.
+
+### Constantes
+
+
+Al contrario que una variable, las constantes que se declaran al principio del
+programa nunca podrán modificar su valor durante la ejecución del
+programa. En un programa se utilizan para evitar escribir valores literales.
+La sentencia utilizada es la sentencia CONSTANTS.
+Ejemplo de la sentencia CONSTANTS:
+CONSTANTS: c_vuelo(5) TYPE c VALUE 'Vuelo',
+ c_fecha TYPE d VALUE '20121231'.
+En este caso vemos que la declaración de constantes y variables es igual, la
+diferencia radica en la cláusula VALUE. Así dotamos de contenido a nuestra
+constante durante toda la ejecución del programa. No se puede asignar un
+valor a una constante durante la ejecución del programa ya que el lenguaje
+ABAP no acepta.
