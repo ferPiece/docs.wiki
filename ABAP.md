@@ -118,8 +118,12 @@ programa nunca podrán modificar su valor durante la ejecución del
 programa. En un programa se utilizan para evitar escribir valores literales.
 La sentencia utilizada es la sentencia CONSTANTS.
 Ejemplo de la sentencia CONSTANTS:
+
+```abap
 CONSTANTS: c_vuelo(5) TYPE c VALUE 'Vuelo',
  c_fecha TYPE d VALUE '20121231'.
+```
+
 En este caso vemos que la declaración de constantes y variables es igual, la
 diferencia radica en la cláusula VALUE. Así dotamos de contenido a nuestra
 constante durante toda la ejecución del programa. No se puede asignar un
